@@ -100,7 +100,7 @@ int main()
     return 0;
 }
 ```
-output:
+output with RTX4070:
 ```
 time = 0.000438048 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 117.668 GB/s
 time = 0.000373792 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 137.895 GB/s
@@ -114,4 +114,19 @@ time = 0.0004112 seconds, dataSizeDecode = 0.0515277 GB, throughputDecode = 125.
 time = 0.000376224 seconds, dataSizeDecode = 0.0515932 GB, throughputDecode = 137.134 GB/s
 ------------------------------------------------
 Average throughput = 138.887 GB/s
+```
+output with RTX5070:
+```
+time = 0.00025296 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 203.764 GB/s
+time = 0.00025872 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 199.227 GB/s
+time = 0.000287584 seconds, dataSizeDecode = 0.0515768 GB, throughputDecode = 179.345 GB/s
+time = 0.000264832 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 194.382 GB/s
+time = 0.00025536 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 201.592 GB/s
+time = 0.000226528 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 227.25 GB/s
+time = 0.000242944 seconds, dataSizeDecode = 0.0514949 GB, throughputDecode = 211.962 GB/s
+time = 0.000260576 seconds, dataSizeDecode = 0.0515768 GB, throughputDecode = 197.934 GB/s
+time = 0.000257216 seconds, dataSizeDecode = 0.0515277 GB, throughputDecode = 200.328 GB/s
+time = 0.000256608 seconds, dataSizeDecode = 0.0515932 GB, throughputDecode = 201.058 GB/s
+------------------------------------------------
+Average throughput = 193.2 GB/s
 ```
