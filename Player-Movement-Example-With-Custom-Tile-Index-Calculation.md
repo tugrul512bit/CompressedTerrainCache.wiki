@@ -117,16 +117,17 @@ Average throughput = 138.887 GB/s
 ```
 output with RTX5070:
 ```
-time = 0.00025296 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 203.764 GB/s
-time = 0.00025872 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 199.227 GB/s
-time = 0.000287584 seconds, dataSizeDecode = 0.0515768 GB, throughputDecode = 179.345 GB/s
-time = 0.000264832 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 194.382 GB/s
-time = 0.00025536 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 201.592 GB/s
-time = 0.000226528 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 227.25 GB/s
-time = 0.000242944 seconds, dataSizeDecode = 0.0514949 GB, throughputDecode = 211.962 GB/s
-time = 0.000260576 seconds, dataSizeDecode = 0.0515768 GB, throughputDecode = 197.934 GB/s
-time = 0.000257216 seconds, dataSizeDecode = 0.0515277 GB, throughputDecode = 200.328 GB/s
-time = 0.000256608 seconds, dataSizeDecode = 0.0515932 GB, throughputDecode = 201.058 GB/s
+time = 0.000261216 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 197.324 GB/s
+time = 0.00024416 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 211.108 GB/s
+time = 0.000244576 seconds, dataSizeDecode = 0.0515441 GB, throughputDecode = 210.749 GB/s
+time = 0.00027504 seconds, dataSizeDecode = 0.0515768 GB, throughputDecode = 187.525 GB/s
+time = 0.000244192 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 210.812 GB/s
+time = 0.00024672 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 208.652 GB/s
+time = 0.000208128 seconds, dataSizeDecode = 0.0514785 GB, throughputDecode = 247.341 GB/s
+time = 0.000226208 seconds, dataSizeDecode = 0.0514949 GB, throughputDecode = 227.644 GB/s
+time = 0.000246496 seconds, dataSizeDecode = 0.0515768 GB, throughputDecode = 209.24 GB/s
+time = 0.000246112 seconds, dataSizeDecode = 0.0515277 GB, throughputDecode = 209.367 GB/s
+time = 0.000241792 seconds, dataSizeDecode = 0.0515932 GB, throughputDecode = 213.379 GB/s
 ------------------------------------------------
-Average throughput = 193.2 GB/s
+Average throughput = 206.4 GB/s
 ```
